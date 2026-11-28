@@ -1,0 +1,1 @@
+{"name":"やさしい予定カレンダー","short_name":"予定カレンダー","description":"予定を入れるだけでInstagram用カレンダー画像を作れます","start_url":"./","scope":"./","display":"standalone","background_color":"#f7fbf7","theme_color":"#176b65","icons":[{"src":"app-icon.png","sizes":"180x180","type":"image/png"}]}
